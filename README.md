@@ -3,7 +3,7 @@
 **Pick your stack. Get the recipe.**
 
 Loadout is Ninite for Windows developers: tick apps, VS Code extensions, fonts,
-global packages and local AI models out of a curated catalog of 123 verified
+global packages and local AI models out of a curated catalog of 124 verified
 items, and get back one readable install script that installs all of it —
 PowerShell for Windows 10 and 11, or bash for Debian and Ubuntu.
 
@@ -38,7 +38,7 @@ And it is `sudo bash -c "$(...)"`, never `curl ... | sudo bash`. The second form
 gives the script no controlling terminal, so any prompt — an apt confirmation, a
 sudo password — hangs forever with nothing printed.
 
-Not everything in the catalog has a Linux equivalent — 37 of the 123 items do
+Not everything in the catalog has a Linux equivalent — 38 of the 124 items do
 not: Docker Desktop and the WSL distros by nature, and a long tail that ships
 only an AppImage, a `.deb` or a tarball. On the Linux target those disappear
 from the grid and every category count adapts (the WSL category disappears
