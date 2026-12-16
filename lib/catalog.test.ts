@@ -94,7 +94,7 @@ describe('linux coverage', () => {
    * missing a `linux` ref is an oversight, not a decision, so this set is the
    * only escape hatch and each entry carries its reason in `data/catalog.ts`.
    *
-   * Two shapes, and the second is the larger one. `docker`, `powertoys` and
+   * Two shapes, and the second is larger. `docker`, `powertoys`, `klakk` and
    * `windows-terminal` have no Linux counterpart at all. The rest do have a
    * Linux build -- it just ships as an AppImage, a .deb or a tarball, none of
    * which the generator can install: `script_install` runs what it downloads
@@ -104,6 +104,7 @@ describe('linux coverage', () => {
   const NO_LINUX_TARGET = new Set([
     'docker',
     'powertoys',
+    'klakk',
     'windows-terminal',
     'vscode',
     'cursor',

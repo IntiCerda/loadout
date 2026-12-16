@@ -403,6 +403,17 @@ export const catalog: Item[] = [
     sizeMb: 250,
   },
   {
+    id: 'klakk',
+    name: 'Klakk',
+    description: 'Mechanical typing sounds (unsigned, US$6.99 plus tax after a three-day trial).',
+    category: 'tools',
+    installer: 'winget',
+    ref: 'Klakk.Klakk',
+    // No Linux target: Klakk ships for Windows and macOS only.
+    sizeMb: 112,
+    note: 'Unsigned Windows installer. US$6.99 once plus applicable tax.',
+  },
+  {
     id: 'jq',
     name: 'jq',
     description: 'Command-line JSON processor.',
